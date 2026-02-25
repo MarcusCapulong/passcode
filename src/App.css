@@ -1,0 +1,49 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: white;
+}
+
+.keypad-container {
+  width: 450px;
+  font-family: sans-serif;
+}
+
+.display {
+  background-color: black;
+  color: yellow;
+  text-align: center;
+  padding: 25px;
+  font-weight: bold;
+  font-size: 2rem;
+  border: 1px solid black;
+  margin-bottom: -1px;
+  position: relative;
+  z-index: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid #a0a0a0;
+  background-color: #a0a0a0;
+  gap: 1px;
+}
+
+button {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 25px 0;
+  font-size: 1.4rem;
+  color: black;
+  cursor: pointer;
+  font-family: inherit;
+  border-radius: 0;
+  outline: none;
+}
+
+button:hover {
+  background-color: #d0d0d0;
+}
